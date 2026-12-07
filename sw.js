@@ -1,5 +1,5 @@
 /* Offline support: keeps the app's files on the phone. Your data is never sent anywhere. */
-const CACHE = 'ai-nutritionist-770aea266485';
+const CACHE = 'ai-nutritionist-d8f4afcd7056';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
